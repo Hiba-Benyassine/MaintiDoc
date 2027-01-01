@@ -1,0 +1,20 @@
+# Contexte Docker leger : donnees, modeles et caches sont montes a l'execution
+.git
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+.cloud-attachments
+.freebuff
+Nouveau dossier (3)
+data/datasets/fine_tuning
+data/pdfs
+data/processed
+data/images
+data/sessions
+data/maintenance/runtime_state.json
+models
+reports
+*.ipynb
+*.log
