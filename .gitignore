@@ -31,6 +31,10 @@ dist/
 # Jupyter
 .ipynb_checkpoints/
 
+# Local, non-redistributable fine-tuning corpus
+/data/datasets/fine_tuning/
+/data/pdfs/fine_tuning_sources/
+
 # Logs and local model weights
 *.log
 *.pt
