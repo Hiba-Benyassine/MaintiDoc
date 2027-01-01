@@ -1,0 +1,49 @@
+{
+  "name": "maintidoc-reranker-adaptation",
+  "version": "v1",
+  "total_examples": 1013,
+  "target_range": [
+    800,
+    1500
+  ],
+  "splits": {
+    "train": {
+      "examples": 769,
+      "documents": [
+        "Epson_ET-2850_Guide_installation_FR_dadd21f208dc",
+        "epson-et2830-guide-utilisation-eu",
+        "epson-et3830-guide-utilisateur",
+        "epson-et4950-guide-utilisateur",
+        "epson_et2850_guide_fr_4b1b2a4a0c80",
+        "ksb-etanorm-fxv",
+        "wilo-atmos-giga-b",
+        "wilo-atmos-giga-nht",
+        "wilo-helix-v",
+        "wilo-rexa-pro",
+        "wilo-yonos-giga2"
+      ]
+    },
+    "val": {
+      "examples": 123,
+      "documents": [
+        "epson-et2870-guide-utilisation-eu",
+        "ksb-etanorm-rx",
+        "ksb-trialine-z",
+        "wilo-npg",
+        "wilo-rexa-norm"
+      ]
+    },
+    "test": {
+      "examples": 121,
+      "documents": [
+        "epson-et2980-guide-utilisateur",
+        "epson-et3843-guide-utilisateur",
+        "epson-et3850-guide-utilisateur",
+        "epson-et4850-guide-utilisateur",
+        "ksb-etaline-l"
+      ]
+    }
+  },
+  "label_origin": "Passage pertinent = extrait cite dans la reponse verifiee du corpus ; negatif difficile = extrait non cite du meme contexte ou document voisin.",
+  "separation": "par document (aucun document commun entre train/val/test)"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "maintidoc-reranker",
+  "version": "maintidoc-reranker-v1",
+  "type": "cross-encoder",
+  "base_model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+  "model_dir": "models/reranker/current",
+  "language": "multilingue (fr/en)",
+  "train_examples": 769,
+  "val_examples": 123,
+  "epochs": 1,
+  "batch_size": 8,
+  "learning_rate": 2e-05,
+  "max_length": 192,
+  "training_seconds": 266.4,
+  "trained_at": "2027-01-01T20:59:10",
+  "dataset_manifest": "data/datasets/reranker/manifest.json",
+  "weights_sha256": "1b8db24a1816d8dd12d6420f8bad348764eed7cb0a392baebd4a9f2ce95a6b14",
+  "limits": "Adaptation pedagogique ; resultats observes uniquement, aucune garantie."
+}

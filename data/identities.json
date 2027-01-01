@@ -1,0 +1,74 @@
+{
+  "_comment": "Identites de demonstration MAINTiDOC (fictives). Jetons dans .env, seuls les hachages sont stockes ici.",
+  "roles": {
+    "technicien": {
+      "tools": [
+        "get_equipment_history",
+        "get_open_tickets",
+        "create_ticket"
+      ],
+      "doc_access": [
+        "technicien"
+      ],
+      "can_create_ticket": true
+    },
+    "chef_equipe": {
+      "tools": [
+        "get_equipment_history",
+        "get_open_tickets",
+        "create_ticket"
+      ],
+      "doc_access": [
+        "technicien",
+        "chef_equipe"
+      ],
+      "can_create_ticket": true
+    },
+    "lecteur": {
+      "tools": [],
+      "doc_access": [],
+      "can_create_ticket": false
+    }
+  },
+  "users": {
+    "tech.casa": {
+      "display_name": "Technicien CASA",
+      "role": "technicien",
+      "sites": [
+        "CASA"
+      ],
+      "token_env": "MAINTIDOC_TOKEN_TECH_CASA",
+      "token_sha256": "cc3457e8fcfc4bf97ae7c5b53f8746a15a0699ceffbd266f54a2e629cc585826",
+      "telegram_user_id": 1001
+    },
+    "tech.rabat": {
+      "display_name": "Technicien Rabat",
+      "role": "technicien",
+      "sites": [
+        "RABAT"
+      ],
+      "token_env": "MAINTIDOC_TOKEN_TECH_RABAT",
+      "token_sha256": "ff0fc3fbf8050ad56112cdd8f1ea4fc0a4bfcc26474898c04989ded1b939b5d0",
+      "telegram_user_id": 1002
+    },
+    "chef.equipe": {
+      "display_name": "Chef d'equipe",
+      "role": "chef_equipe",
+      "sites": [
+        "CASA",
+        "RABAT"
+      ],
+      "token_env": "MAINTIDOC_TOKEN_CHEF",
+      "token_sha256": "aaeb8fea1c6ae686785473eefb53d24c845f79f18e78b84218ae5ce7a34f8341",
+      "telegram_user_id": 1003
+    },
+    "lecteur": {
+      "display_name": "Lecteur (lecture seule)",
+      "role": "lecteur",
+      "sites": [],
+      "token_env": "MAINTIDOC_TOKEN_LECTEUR",
+      "token_sha256": "b4f955eeb92c2bd13a0bbbd9afca9d7a460771932291ead46e271d720d10cfae",
+      "telegram_user_id": null
+    }
+  }
+}
