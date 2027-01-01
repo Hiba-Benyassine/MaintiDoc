@@ -35,6 +35,16 @@ dist/
 /data/datasets/fine_tuning/
 /data/pdfs/fine_tuning_sources/
 
+# Generated indexes, figures and runtime state
+/data/processed/index/
+/data/processed/figures/
+/data/sessions/
+/data/maintenance/runtime_state.json
+
+# Model weights (manifest kept)
+/models/reranker/current/*
+!/models/reranker/current/manifest.json
+
 # Logs and local model weights
 *.log
 *.pt
