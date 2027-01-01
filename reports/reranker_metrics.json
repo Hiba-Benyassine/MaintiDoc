@@ -1,0 +1,80 @@
+{
+  "dataset": "data/datasets/reranker/test.jsonl",
+  "test_examples": 121,
+  "configs": [
+    {
+      "config": "none",
+      "reranker": {
+        "mode": "none",
+        "name": null,
+        "version": "sans-reranker"
+      },
+      "examples": 121,
+      "ndcg_at_5": 0.878,
+      "mrr_at_10": 0.8347,
+      "top1_accuracy": 0.6694,
+      "per_family": {
+        "imprimante": {
+          "n": 87,
+          "ndcg5": 0.8855,
+          "mrr10": 0.8448
+        },
+        "pompe": {
+          "n": 34,
+          "ndcg5": 0.8589,
+          "mrr10": 0.8088
+        }
+      }
+    },
+    {
+      "config": "initial",
+      "reranker": {
+        "mode": "initial",
+        "name": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+        "version": "pretrained-initial"
+      },
+      "examples": 121,
+      "ndcg_at_5": 0.9298,
+      "mrr_at_10": 0.905,
+      "top1_accuracy": 0.8099,
+      "per_family": {
+        "imprimante": {
+          "n": 87,
+          "ndcg5": 0.9321,
+          "mrr10": 0.908
+        },
+        "pompe": {
+          "n": 34,
+          "ndcg5": 0.924,
+          "mrr10": 0.8971
+        }
+      }
+    },
+    {
+      "config": "adapted",
+      "reranker": {
+        "mode": "adapted",
+        "name": "maintidoc-reranker",
+        "version": "maintidoc-reranker-v1",
+        "base_model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+        "sha256": null
+      },
+      "examples": 121,
+      "ndcg_at_5": 0.9573,
+      "mrr_at_10": 0.9421,
+      "top1_accuracy": 0.8843,
+      "per_family": {
+        "imprimante": {
+          "n": 87,
+          "ndcg5": 0.9661,
+          "mrr10": 0.954
+        },
+        "pompe": {
+          "n": 34,
+          "ndcg5": 0.9349,
+          "mrr10": 0.9118
+        }
+      }
+    }
+  ]
+}
