@@ -1,0 +1,7 @@
+{
+ "essai_technique": true,
+ "train": 751,
+ "val": 170,
+ "test": 264,
+ "sans_reponse": 172
+}

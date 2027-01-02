@@ -1,4 +1,4 @@
-"""MAINTiDOC V2 — interface Streamlit (etapes 2, 3 et 4).
+"""MAINTiDOC V2 — interface Streamlit.
 
 Onglets : question texte, analyse de photographie (VLM + RAG multimodal),
 historique/tickets via MCP, brouillon de ticket avec approbation humaine, systeme.
@@ -145,7 +145,7 @@ def _equipment_ids() -> list[str]:
 
 # ----------------------------- Barre latérale --------------------------------
 with st.sidebar:
-    st.title("🛠️ MAINTiDOC V2")
+    st.title(" MAINTiDOC V2")
     st.caption("Assistant documentaire multimodal et agentique ")
 
     users = list_users()
@@ -188,7 +188,7 @@ with st.sidebar:
 
 # --------------------------------- Onglets ------------------------------------
 tab_question, tab_photo, tab_mcp, tab_ticket, tab_system = st.tabs(
-    ["💬 Question", "📷 Photo", "🛠️ Historique & tickets", "📝 Ticket", "⚙️ Système"]
+    [" Question", " Photo", " Historique & tickets", " Ticket", " Système"]
 )
 
 # ---- Onglet 1 : question texte ----

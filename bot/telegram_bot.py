@@ -13,12 +13,17 @@ import json
 import logging
 import os
 import time
+from pathlib import Path
 from typing import Any
 
 import httpx
+from dotenv import load_dotenv
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+logging.getLogger("httpx").setLevel(logging.WARNING)
 logger = logging.getLogger("maintidoc.telegram")
+
+load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
 TELEGRAM_API = "https://api.telegram.org"
 API_BASE_URL = os.getenv("API_BASE_URL", "http://127.0.0.1:8000").rstrip("/")
@@ -162,7 +167,8 @@ class TelegramBot:
             if me.get("ok") is False:
                 self.send(
                     chat_id,
-                    "Compte de messagerie non associe. Contactez l'administrateur pour lier votre compte Telegram a une identite autorisee.",
+                    f"Compte de messagerie non associe (votre ID Telegram : {user_id}). "
+                    "Contactez l'administrateur pour lier votre compte Telegram a une identite autorisee.",
                 )
                 return
             self.send(

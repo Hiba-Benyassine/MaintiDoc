@@ -1,0 +1,5259 @@
+[
+ {
+  "id": "6c0024000f75_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "6c0024000f75_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "6c0024000f75_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "4986d037bbfd_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "7090c4a802df_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "7090c4a802df_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "7090c4a802df_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "59a04e0246cd_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a9873d292c5e_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a9873d292c5e_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a9873d292c5e_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "6d395ac147a7_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "6d395ac147a7_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "6d395ac147a7_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a51d14d09c20_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "a11379bdb1b7_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a11379bdb1b7_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a11379bdb1b7_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "ca5f3025c111_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8320fc3839c5_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8320fc3839c5_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8320fc3839c5_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "adbeaf2e0012_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "adbeaf2e0012_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "2f207e8997f6_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "2f207e8997f6_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "2f207e8997f6_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f5420dcce5b5_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c05716e804f2_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c05716e804f2_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c42025f78529_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c42025f78529_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c42025f78529_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "750421ca089c_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "750421ca089c_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "750421ca089c_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "ff02ab52579b_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "ff02ab52579b_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "ff02ab52579b_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "ec25c7ad1ba0_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "ec25c7ad1ba0_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "ec25c7ad1ba0_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c03bb8bd60bd_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "c03bb8bd60bd_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c03bb8bd60bd_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a6870b2ca166_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a6870b2ca166_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a6870b2ca166_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f2dd91610418_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f2dd91610418_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f2dd91610418_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1077884f69b6_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1077884f69b6_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "47364af5f732_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5c1dc986d8a8_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "408cbbb434a8_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "408cbbb434a8_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "408cbbb434a8_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "e2d236beae78_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "be05fe542a91_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "be05fe542a91_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "3aee1d815e60_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "9438f9a1e2c7_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "9438f9a1e2c7_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "9438f9a1e2c7_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "437384dafeb3_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "437384dafeb3_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "437384dafeb3_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f2887f15df06_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f2887f15df06_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f2887f15df06_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "752dbc4dd5ae_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "752dbc4dd5ae_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "752dbc4dd5ae_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "b68e72a18870_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "7033edb5d72e_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "7033edb5d72e_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "7033edb5d72e_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "51896405aa9c_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "51896405aa9c_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "51896405aa9c_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "6c2355200ef8_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "6c2355200ef8_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "0267a4cce06a_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "0267a4cce06a_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "0267a4cce06a_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "11c2b37c2136_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "11c2b37c2136_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a7ca3b3dc65e_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a7ca3b3dc65e_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a7ca3b3dc65e_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "ae7f88324146_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "ae7f88324146_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "ae7f88324146_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "cc8765e574b3_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "cc8765e574b3_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "cc8765e574b3_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "cc1a20d16a07_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "cc1a20d16a07_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "cc1a20d16a07_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "4ff303deb5c8_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "4ff303deb5c8_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "4ff303deb5c8_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5b04bdecc186_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5b04bdecc186_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5b04bdecc186_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "b55e7d357003_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "b55e7d357003_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "b55e7d357003_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "484198faa7fd_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "484198faa7fd_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "484198faa7fd_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8718019ec9ef_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8718019ec9ef_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8718019ec9ef_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "46c33b4a7dbd_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "46c33b4a7dbd_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "800b1c704568_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "800b1c704568_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "800b1c704568_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "74e01e83d791_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "74e01e83d791_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "74e01e83d791_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "aca5ef05e42d_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "aca5ef05e42d_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "aca5ef05e42d_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a51f50fc8189_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a51f50fc8189_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a51f50fc8189_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "7ca00c3fd456_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "5f83c9f8de14_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5f83c9f8de14_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5f83c9f8de14_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "3d5f80228832_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "3d5f80228832_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "a4fd8a41d867_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a4fd8a41d867_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a4fd8a41d867_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "dfe2a8e7441d_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "dfe2a8e7441d_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "dfe2a8e7441d_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "494734c36b38_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "69151fc29d59_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "69151fc29d59_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "6807f5122f25_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "6807f5122f25_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "6807f5122f25_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c09ad480a15a_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c09ad480a15a_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c09ad480a15a_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "02139f27aa86_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "02139f27aa86_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "02139f27aa86_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "a1d39a77d49f_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "a1d39a77d49f_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "a1d39a77d49f_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "3538c71d7c6b_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "ee6e4cbd7533_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "ee6e4cbd7533_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "ee6e4cbd7533_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "74b1cdf8e162_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "74b1cdf8e162_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "74b1cdf8e162_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "64ccb7beec85_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "64ccb7beec85_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "64ccb7beec85_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "b19459e9f427_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "f588cbdd7036_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "f588cbdd7036_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "f588cbdd7036_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "eee096e8a975_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "671530168819_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "671530168819_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "671530168819_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "6c6c36183b57_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "6c6c36183b57_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "6c6c36183b57_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "d34106406c1f_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "d34106406c1f_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "d34106406c1f_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "ba62624fd6cf_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "ba62624fd6cf_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "ba62624fd6cf_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "9825b800bcf7_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "9825b800bcf7_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "9825b800bcf7_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "f4543c56c480_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "f4543c56c480_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "f4543c56c480_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c2eb8b7972dd_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "c2eb8b7972dd_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c2eb8b7972dd_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "9cc05dc9a2f6_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "9cc05dc9a2f6_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "9cc05dc9a2f6_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "25486f8e6b42_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "25486f8e6b42_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "25486f8e6b42_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "32083ac00db3_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "32083ac00db3_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "32083ac00db3_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "00178377128c_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "00178377128c_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "00178377128c_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "3ce4c7de887c_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "3ce4c7de887c_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "3ce4c7de887c_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "947280531420_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "947280531420_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "947280531420_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "54a5795ad717_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "54a5795ad717_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "54a5795ad717_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "ab77a6596e21_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "ab77a6596e21_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "ab77a6596e21_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "476789f3e0cc_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "476789f3e0cc_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "476789f3e0cc_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "90d406d6e2be_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "90d406d6e2be_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "90d406d6e2be_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "f2bec450d08f_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "f2bec450d08f_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "f2bec450d08f_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "345184264398_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "e99b5a854b1d_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "e99b5a854b1d_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "e99b5a854b1d_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "b32ff5a18121_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "b32ff5a18121_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "b32ff5a18121_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c80694eb0b50_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c80694eb0b50_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c80694eb0b50_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "0928eaf44022_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "0928eaf44022_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "0928eaf44022_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "0c62a19ba4a6_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "0c62a19ba4a6_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "0c62a19ba4a6_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "400eb857d251_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "400eb857d251_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "400eb857d251_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "d8aadad329ef_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "d8aadad329ef_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "d8aadad329ef_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "5d1daed11b67_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "5d1daed11b67_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "5d1daed11b67_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "00b45e1a4a4e_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "00b45e1a4a4e_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "00b45e1a4a4e_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "47c3c4311a35_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "47c3c4311a35_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "47c3c4311a35_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "6d0f770df341_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "bbaa113b0ba2_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "bbaa113b0ba2_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "bbaa113b0ba2_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "ebc807d6e05b_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "ebc807d6e05b_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "ebc807d6e05b_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "6e945ae16355_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "6e945ae16355_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "6e945ae16355_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "b0326c46e4a3_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "b0326c46e4a3_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "b0326c46e4a3_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "f8cf0b45fe99_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "f8cf0b45fe99_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "6e3652bf9681_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "6e3652bf9681_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "6e3652bf9681_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "86648f8b5bc8_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "86648f8b5bc8_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "86648f8b5bc8_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "3c4349a522c7_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "3c4349a522c7_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": true
+ },
+ {
+  "id": "3c4349a522c7_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "0296de7c8ce1_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": true
+ },
+ {
+  "id": "0296de7c8ce1_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": true
+ },
+ {
+  "id": "0296de7c8ce1_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "193b18119d79_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "193b18119d79_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "193b18119d79_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "33fe5fa9c89e_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": true
+ },
+ {
+  "id": "33fe5fa9c89e_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "33fe5fa9c89e_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": true
+ },
+ {
+  "id": "5b60505c076a_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "5b60505c076a_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": true
+ },
+ {
+  "id": "5b60505c076a_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": true
+ },
+ {
+  "id": "3694e80d1049_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "3694e80d1049_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "3694e80d1049_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "19a575ce65b4_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "19a575ce65b4_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": true
+ },
+ {
+  "id": "19a575ce65b4_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "4e1fe0387fc5_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "7c7da8338487_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "7c7da8338487_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "7c7da8338487_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "6fff0dbd5aa7_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "6fff0dbd5aa7_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "6fff0dbd5aa7_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "7157a29fed33_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "7157a29fed33_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "7157a29fed33_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a338f700ef40_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a338f700ef40_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a338f700ef40_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5dba6e1ba875_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5dba6e1ba875_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5dba6e1ba875_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "ba89f3f34781_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "ba89f3f34781_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "ba89f3f34781_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "15ea14bbc4b1_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "15ea14bbc4b1_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "15ea14bbc4b1_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "d758c0525d27_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "d758c0525d27_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "d758c0525d27_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8acbf887cba2_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8acbf887cba2_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8acbf887cba2_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "7575450f5d47_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "7575450f5d47_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "7575450f5d47_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "6f03f702b946_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "6f03f702b946_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "6f03f702b946_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "059723ec0e27_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "059723ec0e27_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "059723ec0e27_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5790112dc6c8_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5790112dc6c8_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5790112dc6c8_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "2fe2e93b9b91_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "2fe2e93b9b91_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "2fe2e93b9b91_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "eafdfca43e43_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "eafdfca43e43_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "eafdfca43e43_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "d117d0ce3df7_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "d117d0ce3df7_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "d117d0ce3df7_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1d5254735594_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "1d5254735594_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1d5254735594_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "5eaa74b69032_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5eaa74b69032_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5eaa74b69032_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "872d4d43caee_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "872d4d43caee_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "872d4d43caee_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "23f5de05f2bd_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "23f5de05f2bd_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "23f5de05f2bd_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "75cffa546d13_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "75cffa546d13_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "75cffa546d13_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "df35c9d359f2_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "df35c9d359f2_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "df35c9d359f2_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "2a7aed18680e_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "2a7aed18680e_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "2a7aed18680e_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "724e8c276d11_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "724e8c276d11_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "724e8c276d11_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "6a5a90563a45_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "6a5a90563a45_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "6a5a90563a45_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "aeb21af419c6_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "aeb21af419c6_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "aeb21af419c6_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "b46a7db875ef_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "b46a7db875ef_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "b46a7db875ef_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c62d72ca98b1_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "c62d72ca98b1_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c62d72ca98b1_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "01b0a259b31a_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "01b0a259b31a_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "01b0a259b31a_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "45cfab445c32_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "45cfab445c32_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "45cfab445c32_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "79f5c59945b4_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "79f5c59945b4_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "79f5c59945b4_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5be625b7c9a0_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5be625b7c9a0_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5be625b7c9a0_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "14312c97ca50_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "14312c97ca50_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "14312c97ca50_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "b28ebf817315_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "b28ebf817315_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "b28ebf817315_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "886dcfaa3dc9_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "886dcfaa3dc9_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "886dcfaa3dc9_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "ced9644de5dd_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "ced9644de5dd_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "ced9644de5dd_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "83e9a6c1ec51_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "83e9a6c1ec51_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "83e9a6c1ec51_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "9aab34da6404_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "9aab34da6404_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "9aab34da6404_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "0aa69c2e153b_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "0aa69c2e153b_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "0aa69c2e153b_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8ac472fd67b9_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8ac472fd67b9_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8ac472fd67b9_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1f418ac5a2f9_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1f418ac5a2f9_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1f418ac5a2f9_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "dce2eae45983_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "dce2eae45983_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "dce2eae45983_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5ce5383290f2_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5ce5383290f2_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5ce5383290f2_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "cf019f27fa7c_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "cf019f27fa7c_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "cf019f27fa7c_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "fe4f0c01d0c6_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "fe4f0c01d0c6_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "fe4f0c01d0c6_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "05aa79b22867_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "05aa79b22867_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "05aa79b22867_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "0f2536d41749_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "0f2536d41749_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "0f2536d41749_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "705019254908_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "705019254908_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "705019254908_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "3c7274b08720_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "3c7274b08720_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "3c7274b08720_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "f02a095303f8_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f02a095303f8_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f02a095303f8_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "bfbbe6026462_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "bfbbe6026462_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "bfbbe6026462_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "bc9070e3a924_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "bc9070e3a924_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "bc9070e3a924_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "0997103e5303_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "0997103e5303_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "0997103e5303_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "4ec8a751b352_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "4ec8a751b352_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "4ec8a751b352_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "5dfad6d0c0dc_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "5dfad6d0c0dc_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "5dfad6d0c0dc_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "94322da8253e_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "94322da8253e_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "94322da8253e_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "b335dee9b48a_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "b335dee9b48a_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "b335dee9b48a_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "27cf52f8afbf_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "27cf52f8afbf_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "27cf52f8afbf_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "9865a1593c82_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "9865a1593c82_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "9865a1593c82_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "a5a112a80df7_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "a5a112a80df7_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "a5a112a80df7_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "7d5b8c090c58_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "7d5b8c090c58_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "7d5b8c090c58_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c4429131e66c_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c4429131e66c_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c4429131e66c_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "1eae0c96699e_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "1eae0c96699e_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "1eae0c96699e_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "5d823ca640b0_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "5d823ca640b0_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "5d823ca640b0_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "5c2aaf1dcf5b_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "5c2aaf1dcf5b_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "5c2aaf1dcf5b_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "07a35957d85d_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "07a35957d85d_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "56ab162330a5_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "56ab162330a5_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "56ab162330a5_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "f6bd61293cab_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "f6bd61293cab_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "f6bd61293cab_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "135ae18b5f91_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "135ae18b5f91_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "135ae18b5f91_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "f1ba0e53e2cb_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "f1ba0e53e2cb_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c6a1d49b4611_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c6a1d49b4611_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c6a1d49b4611_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "1292325a62c0_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "1292325a62c0_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "1292325a62c0_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "568f1c8e1fdb_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "568f1c8e1fdb_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "568f1c8e1fdb_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "b65f4fd976b7_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "b65f4fd976b7_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "b65f4fd976b7_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "6a32fc39e99b_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "6a32fc39e99b_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "6a32fc39e99b_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "ccd56140cb8c_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "ccd56140cb8c_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "ccd56140cb8c_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "4aa251ed30a7_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "4aa251ed30a7_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "4aa251ed30a7_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "39d45fca8e91_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "39d45fca8e91_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "39d45fca8e91_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "e89fad4e4243_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "e89fad4e4243_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "e89fad4e4243_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "7912439c5a1c_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "7912439c5a1c_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "7912439c5a1c_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "93c50d747698_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "93c50d747698_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "93c50d747698_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "22048bf2ed3b_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "22048bf2ed3b_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "22048bf2ed3b_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "dcab79dab69b_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "dcab79dab69b_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "dcab79dab69b_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "914b0693689b_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "914b0693689b_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "914b0693689b_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "48f7881d4950_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "48f7881d4950_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "48f7881d4950_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "6bd0d4773871_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "6bd0d4773871_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "2feb1e96cef5_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "2feb1e96cef5_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "2feb1e96cef5_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "969dc8868773_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "969dc8868773_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "969dc8868773_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "e19e8da30fba_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "e19e8da30fba_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "e19e8da30fba_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "0811e8f819f7_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "0811e8f819f7_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "0811e8f819f7_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "b748a3d3168c_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "b748a3d3168c_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "f354acdfc748_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "f354acdfc748_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "f354acdfc748_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "397618bbcb02_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "397618bbcb02_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "397618bbcb02_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "8b05bf2ae358_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "8b05bf2ae358_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": true
+ },
+ {
+  "id": "8b05bf2ae358_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "165ed63d65ee_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "165ed63d65ee_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "165ed63d65ee_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "9e5de52023ca_fr1",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "9e5de52023ca_fr2",
+  "langue": "fr",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": true
+ },
+ {
+  "id": "9e5de52023ca_en1",
+  "langue": "en",
+  "famille": "pompe",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "75b39cc60256_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "75b39cc60256_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "75b39cc60256_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "671849693264_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "671849693264_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "671849693264_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1219adf7bae4_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1219adf7bae4_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1219adf7bae4_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "2153f2af5b9e_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "2153f2af5b9e_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "2153f2af5b9e_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a953cf63666c_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a953cf63666c_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a953cf63666c_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "db8ed40b72a1_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "db8ed40b72a1_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "db8ed40b72a1_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "0d088c42e298_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "0d088c42e298_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "0d088c42e298_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "12a0f8309342_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "12a0f8309342_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "12a0f8309342_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "4d827b06a2ad_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "4d827b06a2ad_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "4d827b06a2ad_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "807c5d867722_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "807c5d867722_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "807c5d867722_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5cb1974966af_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5cb1974966af_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5cb1974966af_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c1c5961f8146_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c1c5961f8146_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "c1c5961f8146_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "fa6462500fe2_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "fa6462500fe2_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "fa6462500fe2_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "3a60247e5936_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "3a60247e5936_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "3a60247e5936_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "107b97238374_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "107b97238374_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "107b97238374_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "803394f74bbb_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "803394f74bbb_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "803394f74bbb_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5f8e650a05e2_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5f8e650a05e2_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "5f8e650a05e2_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8632595cd736_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8632595cd736_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "8632595cd736_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1e81acaa5f76_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "1e81acaa5f76_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "1e81acaa5f76_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1f04eda022fa_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1f04eda022fa_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1f04eda022fa_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c5313aee99d4_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c5313aee99d4_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c5313aee99d4_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f331e471c1f4_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "f331e471c1f4_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f331e471c1f4_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c8fa0f00a205_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c8fa0f00a205_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "c8fa0f00a205_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "e2165c5fff9e_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "e2165c5fff9e_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "e2165c5fff9e_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "cd06528c9732_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "cd06528c9732_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "cd06528c9732_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "17159c956168_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "17159c956168_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "17159c956168_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "463368e56d0a_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f05f854c5cfe_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f05f854c5cfe_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "f05f854c5cfe_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "a4746dc4ec84_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a4746dc4ec84_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "a4746dc4ec84_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "0d68deee9db7_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "0d68deee9db7_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "0d68deee9db7_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "7fd29c236363_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": true
+ },
+ {
+  "id": "7fd29c236363_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "7fd29c236363_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1f3e3d58ebe8_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1f3e3d58ebe8_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "1f3e3d58ebe8_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "3f3f36c47101_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "3f3f36c47101_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "3f3f36c47101_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "texte",
+  "sans_reponse": false
+ },
+ {
+  "id": "d736c108bdb2_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "d736c108bdb2_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "d736c108bdb2_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "1990a2bd2d2e_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "1990a2bd2d2e_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "1990a2bd2d2e_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "36c0945c2b81_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "36c0945c2b81_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "36c0945c2b81_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "b9b124138a2f_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "b9b124138a2f_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "b9b124138a2f_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "87cd2b3e470e_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "87cd2b3e470e_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "87cd2b3e470e_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "a32f976070a7_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "a32f976070a7_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "a32f976070a7_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "642e2ee33934_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "642e2ee33934_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "642e2ee33934_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c2eddcd00fd5_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c2eddcd00fd5_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "c2eddcd00fd5_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "4a5b72e75f56_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "4a5b72e75f56_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "4a5b72e75f56_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "5fce324985e5_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "5fce324985e5_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "5fce324985e5_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "554691a68ef0_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "554691a68ef0_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "a75da9d04565_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "a75da9d04565_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "a75da9d04565_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "e8da35a1ab34_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "e8da35a1ab34_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "e8da35a1ab34_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "7f51bcd582eb_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "7f51bcd582eb_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "7f51bcd582eb_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "23f8f3986bcf_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "23f8f3986bcf_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "23f8f3986bcf_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "0f0bba24290f_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "0f0bba24290f_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "0f0bba24290f_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "067e630d1bb4_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "067e630d1bb4_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "067e630d1bb4_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": true
+ },
+ {
+  "id": "ffcc0f1cc995_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "ffcc0f1cc995_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "ffcc0f1cc995_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "figure",
+  "sans_reponse": false
+ },
+ {
+  "id": "25c797a9e296_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "25c797a9e296_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "25c797a9e296_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "1fa0404ecaaf_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "1fa0404ecaaf_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "1fa0404ecaaf_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "6f11b8821eec_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "6f11b8821eec_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "6f11b8821eec_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "b281192b00bb_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "b281192b00bb_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "b281192b00bb_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "a2c8213d26bb_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "a2c8213d26bb_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "a2c8213d26bb_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "f92a50758dbd_fr1",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "f92a50758dbd_fr2",
+  "langue": "fr",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ },
+ {
+  "id": "f92a50758dbd_en1",
+  "langue": "en",
+  "famille": "imprimante",
+  "type": "tableau",
+  "sans_reponse": false
+ }
+]

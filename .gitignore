@@ -31,9 +31,7 @@ dist/
 # Jupyter
 .ipynb_checkpoints/
 
-# Local, non-redistributable fine-tuning corpus
-/data/datasets/fine_tuning/
-/data/pdfs/fine_tuning_sources/
+
 
 # Generated indexes, figures and runtime state
 /data/processed/index/
