@@ -25,7 +25,7 @@ from maintidoc.maintenance import load_parc
 from maintidoc.service import get_service
 from maintidoc.store import IndexNotBuilt, get_store, reload_store
 
-st.set_page_config(page_title="MAINTiDOC V2", page_icon="🛠️", layout="wide")
+st.set_page_config(page_title="MAINTiDOC ", page_icon="🛠️", layout="wide")
 
 
 @st.cache_resource
@@ -146,7 +146,7 @@ def _equipment_ids() -> list[str]:
 # ----------------------------- Barre latérale --------------------------------
 with st.sidebar:
     st.title("🛠️ MAINTiDOC V2")
-    st.caption("Assistant documentaire multimodal et agentique — étapes 2, 3, 4")
+    st.caption("Assistant documentaire multimodal et agentique ")
 
     users = list_users()
     labels = [f"{u.display_name} · {u.role} · {', '.join(u.sites) or 'aucun site'}" for u in users]
